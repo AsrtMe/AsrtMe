@@ -1,10 +1,6 @@
 {
   "calendar": [
     {
-      "count": 1,
-      "date": "2025-12-04"
-    },
-    {
       "count": 0,
       "date": "2025-12-05"
     },
@@ -1459,11 +1455,15 @@
     {
       "count": 0,
       "date": "2026-12-03"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-04"
     }
   ],
   "calendar_status": "available",
   "counts": {
-    "contributions": 59,
+    "contributions": 58,
     "public_projects": 2,
     "stars": 0
   },
@@ -1476,13 +1476,13 @@
   "login": "AsrtMe",
   "period": {
     "days": 365,
-    "end": "2026-12-03",
-    "start": "2025-12-04",
+    "end": "2026-12-04",
+    "start": "2025-12-05",
     "timezone": "UTC"
   },
   "schema_version": 1,
   "source": {
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "endpoint": "https://api.github.com/graphql",
     "kind": "github_graphql"
   }
