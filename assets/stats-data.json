@@ -2,10 +2,6 @@
   "calendar": [
     {
       "count": 0,
-      "date": "2026-01-02"
-    },
-    {
-      "count": 0,
       "date": "2026-01-03"
     },
     {
@@ -1459,6 +1455,10 @@
     {
       "count": 0,
       "date": "2027-01-01"
+    },
+    {
+      "count": 0,
+      "date": "2027-01-02"
     }
   ],
   "calendar_status": "available",
@@ -1476,13 +1476,13 @@
   "login": "AsrtMe",
   "period": {
     "days": 365,
-    "end": "2027-01-01",
-    "start": "2026-01-02",
+    "end": "2027-01-02",
+    "start": "2026-01-03",
     "timezone": "UTC"
   },
   "schema_version": 1,
   "source": {
-    "checked_on": "2027-01-01",
+    "checked_on": "2027-01-02",
     "endpoint": "https://api.github.com/graphql",
     "kind": "github_graphql"
   }
